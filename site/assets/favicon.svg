@@ -1,0 +1,12 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="-4.00 -4.00 711.00 711.00" width="711.00" height="711.00" fill="none" role="img" aria-labelledby="title desc" xml:lang="pt-BR">
+  <title id="title">Hemisphere — símbolo isolado</title>
+  <desc id="desc">Símbolo cromático sem wordmark. Cores #11425D, #C0D6EA e #DDFF55. Abaixo de 32px, preferir a versão monocromática.</desc>
+  <!-- Símbolo isolado, sem wordmark. -->
+  <!-- Geometria do símbolo, quadro de referência 2048px: hemisfério esquerdo centro (984, 856) r=312; hemisfério direito centro (1063, 935) r=312; conector visível x=984 y=858 largura=79 altura=78. O retângulo do conector avança 1px sob cada diâmetro; os semicírculos ficam por cima. -->
+  <g id="symbol">
+    <rect id="connector" x="311.00" y="314.00" width="81.00" height="78.00" fill="#DDFF55"/>
+    <path id="hemisphere-left" fill="#11425D" d="M312.00 0.00 A312.00 312.00 0 0 0 312.00 624.00 Z"/>
+    <path id="hemisphere-right" fill="#C0D6EA" d="M391.00 79.00 A312.00 312.00 0 0 1 391.00 703.00 Z"/>
+  </g>
+</svg>

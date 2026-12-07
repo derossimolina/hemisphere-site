@@ -1,5 +1,0 @@
-services:
-  - type: web
-    name: hemisphere-site
-    runtime: static
-    staticPublishPath: ./site
