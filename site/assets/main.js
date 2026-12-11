@@ -141,6 +141,7 @@
       var name = String(formData.get('name') || '').trim();
       var email = String(formData.get('email') || '').trim();
       var organization = String(formData.get('organization') || '').trim();
+      var role = String(formData.get('role') || '').trim();
       var topic = String(formData.get('topic') || '').trim();
       var message = String(formData.get('message') || '').trim();
 
@@ -171,8 +172,8 @@
           if (statusEl) {
             statusEl.className = 'form-status form-status--success is-visible';
             statusEl.textContent = lang === 'en'
-              ? 'Message sent successfully. Our team will reply shortly via hemisphere@derossi.dev or contato@derossi.dev.'
-              : 'Mensagem enviada com sucesso. Nossa equipe retornará em breve por hemisphere@derossi.dev ou contato@derossi.dev.';
+              ? 'Message sent. Hemisphere will reply within two business days via hemisphere@derossi.dev.'
+              : 'Mensagem enviada. A Hemisphere responde em até dois dias úteis por hemisphere@derossi.dev.';
           }
         })
         .catch(function () {
@@ -180,7 +181,8 @@
           var body = encodeURIComponent(
             'Nome: ' + name + '\n' +
             'E-mail: ' + email + '\n' +
-            'Organização: ' + (organization || '-') + '\n' +
+            'Empresa: ' + (organization || '-') + '\n' +
+            'Cargo: ' + (role || '-') + '\n' +
             'Assunto: ' + (topic || '-') + '\n\n' +
             message
           );

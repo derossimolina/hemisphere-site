@@ -4,7 +4,7 @@
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
   <title>Contato — Hemisphere</title>
-  <meta name="description" content="Entre em contato com a equipe do Hemisphere para projetos de risco político e geopolítico, relações governamentais ou acesso antecipado ao webapp.">
+  <meta name="description" content="Fale com a Hemisphere. Comece por uma conversa de diagnóstico, sem custo e sob sigilo.">
   <link rel="icon" type="image/svg+xml" href="../assets/favicon.svg">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -14,8 +14,8 @@
 <body
   data-title-pt="Contato — Hemisphere"
   data-title-en="Contact — Hemisphere"
-  data-desc-pt="Entre em contato com a equipe do Hemisphere para projetos de risco político e geopolítico, relações governamentais ou acesso antecipado ao webapp."
-  data-desc-en="Contact the Hemisphere team for political and geopolitical risk engagements, government relations, or early access to our webapp."
+  data-desc-pt="Fale com a Hemisphere. Comece por uma conversa de diagnóstico, sem custo e sob sigilo."
+  data-desc-en="Contact Hemisphere. Start with a diagnostic conversation, at no cost and in confidence."
 >
 
   <header class="site-header">
@@ -28,8 +28,9 @@
       <span>Hemisphere</span>
     </a>
     <nav class="site-nav" aria-label="Navegação principal">
+      <a href="../features/" class="nav-link" data-pt="Soluções" data-en="Solutions">Soluções</a>
+      <a href="../metodo/" class="nav-link" data-pt="Método" data-en="Method">Método</a>
       <a href="../sobre/" class="nav-link" data-pt="Sobre" data-en="About">Sobre</a>
-      <a href="../features/" class="nav-link" data-pt="Soluções" data-en="Features">Soluções</a>
       <a href="../contato/" class="nav-link is-active" data-pt="Contato" data-en="Contact">Contato</a>
       <div class="lang-switch" role="group" aria-label="Idioma / Language">
         <button type="button" class="lang-btn is-active" data-lang="pt" aria-pressed="true">PT</button>
@@ -43,11 +44,16 @@
     <section class="page-hero container">
       <p class="section-label hero-label" data-pt="Contato" data-en="Contact">Contato</p>
       <h1 class="page-hero-headline"
-          data-pt="Converse com nossa equipe."
-          data-en="Start a conversation with our team.">Converse com nossa equipe.</h1>
+          data-pt="Fale com a Hemisphere."
+          data-en="Contact Hemisphere.">Fale com a Hemisphere.</h1>
       <p class="page-hero-intro"
-         data-pt="Preencha o formulário abaixo para solicitar uma conversa sobre relatórios de impacto, country factbooks, white papers, planejamento estratégico, relações governamentais ou acesso antecipado ao webapp Hemisphere."
-         data-en="Fill out the form below to discuss impact reports, country factbooks, white papers, strategic planning, government relations, or early access to the Hemisphere webapp.">Preencha o formulário abaixo para solicitar uma conversa sobre relatórios de impacto, country factbooks, white papers, planejamento estratégico, relações governamentais ou acesso antecipado ao webapp Hemisphere.</p>
+         data-pt="O que você enviar é tratado com sigilo e usado só para responder. A Hemisphere responde em até dois dias úteis. Detalhes na política de privacidade."
+         data-en="Whatever you send is treated in confidence and used only to reply. Hemisphere replies within two business days. Details in the privacy policy.">O que você enviar é tratado com sigilo e usado só para responder. A Hemisphere responde em até dois dias úteis. Detalhes na política de privacidade.</p>
+      <div class="about-actions">
+        <a href="https://derossi.dev/privacidade/" target="_blank" rel="noopener noreferrer" class="inline-link"
+           data-pt="Política de privacidade ↗"
+           data-en="Privacy policy ↗">Política de privacidade ↗</a>
+      </div>
     </section>
 
     <!-- Contact Form Section -->
@@ -58,6 +64,10 @@
           <div>
             <span class="contact-channel-label" data-pt="Hemisphere" data-en="Hemisphere">Hemisphere</span>
             <a href="mailto:hemisphere@derossi.dev" class="contact-channel-link">hemisphere@derossi.dev</a>
+          </div>
+          <div>
+            <span class="contact-channel-label" data-pt="LinkedIn" data-en="LinkedIn">LinkedIn</span>
+            <a href="https://www.linkedin.com/company/hemisphere-risk" target="_blank" rel="noopener noreferrer" class="contact-channel-link">hemisphere-risk ↗</a>
           </div>
           <div>
             <span class="contact-channel-label" data-pt="Institucional · derossi.dev" data-en="Institutional · derossi.dev">Institucional · derossi.dev</span>
@@ -113,29 +123,46 @@
 
           <div class="form-row-2">
             <div class="form-field">
-              <label for="contact-org" class="form-label" data-pt="Organização / Empresa" data-en="Organization / Company">Organização / Empresa</label>
+              <label for="contact-org" class="form-label" data-pt="Empresa" data-en="Company">Empresa</label>
               <input
                 id="contact-org"
                 name="organization"
                 type="text"
                 class="form-input"
-                placeholder="Nome da organização"
-                data-placeholder-pt="Nome da organização"
-                data-placeholder-en="Organization name"
+                placeholder="Nome da empresa"
+                data-placeholder-pt="Nome da empresa"
+                data-placeholder-en="Company name"
               >
             </div>
             <div class="form-field">
-              <label for="contact-topic" class="form-label" data-pt="Área de interesse" data-en="Area of interest">Área de interesse</label>
-              <select id="contact-topic" name="topic" class="form-select">
-                <option value="Webapp Hemisphere (Acesso antecipado)" data-pt="Webapp Hemisphere (Acesso antecipado)" data-en="Hemisphere Webapp (Early access)">Webapp Hemisphere (Acesso antecipado)</option>
-                <option value="Relatórios de Impacto" data-pt="Relatórios de Impacto" data-en="Impact Reports">Relatórios de Impacto</option>
-                <option value="Country Factbook" data-pt="Country Factbook" data-en="Country Factbook">Country Factbook</option>
-                <option value="White Papers para Tomada de Decisão" data-pt="White Papers para Tomada de Decisão" data-en="Decision-Making White Papers">White Papers para Tomada de Decisão</option>
-                <option value="Apoio em Planejamento Estratégico" data-pt="Apoio em Planejamento Estratégico" data-en="Strategic Planning Support">Apoio em Planejamento Estratégico</option>
-                <option value="Relações Governamentais" data-pt="Relações Governamentais Nacionais e Internacionais" data-en="Domestic &amp; International Government Relations">Relações Governamentais Nacionais e Internacionais</option>
-                <option value="Outro assunto" data-pt="Outro assunto" data-en="Other inquiry">Outro assunto</option>
-              </select>
+              <label for="contact-role" class="form-label" data-pt="Cargo" data-en="Role">Cargo</label>
+              <input
+                id="contact-role"
+                name="role"
+                type="text"
+                class="form-input"
+                placeholder="Seu cargo"
+                data-placeholder-pt="Seu cargo"
+                data-placeholder-en="Your role"
+              >
             </div>
+          </div>
+
+          <div class="form-field">
+            <label for="contact-topic" class="form-label" data-pt="Assunto" data-en="Subject">Assunto</label>
+            <select id="contact-topic" name="topic" class="form-select">
+              <option value="Conversa de diagnóstico" data-pt="Conversa de diagnóstico" data-en="Diagnostic conversation">Conversa de diagnóstico</option>
+              <option value="Nota de risco" data-pt="Nota de risco" data-en="Risk note">Nota de risco</option>
+              <option value="Palestra" data-pt="Palestra" data-en="Talk">Palestra</option>
+              <option value="Stress Test tecnogeopolítico" data-pt="Stress Test tecnogeopolítico" data-en="Techno-geopolitical Stress Test">Stress Test tecnogeopolítico</option>
+              <option value="War gaming" data-pt="War gaming (em breve)" data-en="War gaming (coming soon)">War gaming (em breve)</option>
+              <option value="Diagnóstico" data-pt="Diagnóstico" data-en="Diagnostic">Diagnóstico</option>
+              <option value="Briefing mensal" data-pt="Briefing mensal" data-en="Monthly briefing">Briefing mensal</option>
+              <option value="Parecer" data-pt="Parecer" data-en="Advisory opinion">Parecer</option>
+              <option value="Relações governamentais" data-pt="Relações governamentais" data-en="Government relations">Relações governamentais</option>
+              <option value="Webapp Hemisphere" data-pt="Webapp Hemisphere" data-en="Hemisphere webapp">Webapp Hemisphere</option>
+              <option value="Outro assunto" data-pt="Outro assunto" data-en="Other inquiry">Outro assunto</option>
+            </select>
           </div>
 
           <div class="form-field">
@@ -145,17 +172,17 @@
               name="message"
               class="form-textarea"
               required
-              placeholder="Descreva brevemente o contexto, país ou tecnologia de interesse e o prazo estimado."
-              data-placeholder-pt="Descreva brevemente o contexto, país ou tecnologia de interesse e o prazo estimado."
-              data-placeholder-en="Briefly describe your context, countries or technologies of interest, and expected timeline."
+              placeholder="Descreva brevemente o contexto, as tecnologias de que a empresa depende e o prazo estimado."
+              data-placeholder-pt="Descreva brevemente o contexto, as tecnologias de que a empresa depende e o prazo estimado."
+              data-placeholder-en="Briefly describe the context, the technologies the company depends on, and the expected timeline."
             ></textarea>
           </div>
 
           <div class="form-actions">
             <button type="submit" class="pill-btn" data-pt="Enviar mensagem" data-en="Send message">Enviar mensagem</button>
             <span class="form-note"
-                  data-pt="Enviado para hemisphere@derossi.dev e contato@derossi.dev."
-                  data-en="Delivered to hemisphere@derossi.dev and contato@derossi.dev.">Enviado para hemisphere@derossi.dev e contato@derossi.dev.</span>
+                  data-pt="Enviado para hemisphere@derossi.dev e contato@derossi.dev, sob sigilo."
+                  data-en="Delivered to hemisphere@derossi.dev and contato@derossi.dev, in confidence.">Enviado para hemisphere@derossi.dev e contato@derossi.dev, sob sigilo.</span>
           </div>
 
           <div id="form-status" class="form-status" role="status" aria-live="polite"></div>
@@ -177,16 +204,18 @@
          data-pt="Hemisphere — um produto derossi.dev"
          data-en="Hemisphere — a derossi.dev product">Hemisphere — um produto derossi.dev</p>
       <div class="footer-paragraphs">
-        <p data-pt="Forecasting, monitoramento por IA e análise de risco político e geopolítico com foco em dependência tecnológica."
-           data-en="Forecasting, AI monitoring, and political &amp; geopolitical risk analysis focused on technological dependence.">Forecasting, monitoramento por IA e análise de risco político e geopolítico com foco em dependência tecnológica.</p>
-        <p data-pt="Atuação independente, apartidária e orientada por dados públicos e privados, modelagem quantitativa e documentos oficiais."
-           data-en="Independent, non-partisan intelligence driven by public and private data, quantitative modeling, and official records.">Atuação independente, apartidária e orientada por dados públicos e privados, modelagem quantitativa e documentos oficiais.</p>
+        <p data-pt="Análise de risco político e geopolítico com foco em dependência tecnológica."
+           data-en="Political and geopolitical risk analysis focused on technological dependence.">Análise de risco político e geopolítico com foco em dependência tecnológica.</p>
+        <p data-pt="No serviço, sem vínculo partidário."
+           data-en="No party ties in our work.">No serviço, sem vínculo partidário.</p>
       </div>
       <nav class="footer-nav" aria-label="Links do rodapé">
         <a href="../" data-pt="Início" data-en="Home">Início</a>
+        <a href="../features/" data-pt="Soluções" data-en="Solutions">Soluções</a>
+        <a href="../metodo/" data-pt="Método" data-en="Method">Método</a>
         <a href="../sobre/" data-pt="Sobre" data-en="About">Sobre</a>
-        <a href="../features/" data-pt="Soluções" data-en="Features">Soluções</a>
         <a href="../contato/" data-pt="Contato" data-en="Contact">Contato</a>
+        <a href="https://derossi.dev/privacidade/" target="_blank" rel="noopener noreferrer" data-pt="Privacidade ↗" data-en="Privacy ↗">Privacidade ↗</a>
         <a href="https://derossi.dev" target="_blank" rel="noopener noreferrer">derossi.dev ↗</a>
       </nav>
     </div>
@@ -198,6 +227,12 @@
       <span>Freedom by data</span>
     </div>
     <div class="bottom-right">
+      <a href="https://www.linkedin.com/company/hemisphere-risk" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="LinkedIn">
+        <svg class="social-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
+          <path d="M20.45 20.45h-3.56v-5.57c0-1.33-.02-3.04-1.85-3.04-1.85 0-2.14 1.45-2.14 2.94v5.67H9.35V9h3.41v1.56h.05c.48-.9 1.64-1.85 3.37-1.85 3.6 0 4.27 2.37 4.27 5.46v6.28zM5.34 7.43a2.06 2.06 0 1 1 0-4.13 2.06 2.06 0 0 1 0 4.13zM7.12 20.45H3.56V9h3.56v11.45zM22.22 0H1.77C.79 0 0 .77 0 1.73v20.54C0 23.23.79 24 1.77 24h20.45c.98 0 1.78-.77 1.78-1.73V1.73C24 .77 23.2 0 22.22 0z"/>
+        </svg>
+        <span>LinkedIn</span>
+      </a>
       <a href="https://instagram.com/hemisphere.risk" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Instagram">
         <svg class="social-icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
           <rect x="2" y="2" width="20" height="20" rx="5" ry="5"></rect>
@@ -205,12 +240,6 @@
           <line x1="17.5" y1="6.5" x2="17.51" y2="6.5"></line>
         </svg>
         <span>Instagram</span>
-      </a>
-      <a href="https://x.com/derossidev" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="X">
-        <svg class="social-icon" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true">
-          <path d="M18.244 2.25h3.308l-7.227 8.26 8.502 11.24H16.17l-5.214-6.817L4.99 21.75H1.68l7.73-8.835L1.254 2.25H8.08l4.713 6.231zm-1.161 17.52h1.833L7.084 4.126H5.117z"/>
-        </svg>
-        <span>X</span>
       </a>
     </div>
   </div>
