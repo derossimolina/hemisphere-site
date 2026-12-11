@@ -1,6 +1,6 @@
 # Hemisphere — Site Institucional (`hemisphere.derossi.dev`)
 
-Produto da **derossi.dev** dedicado a forecasting e análise de risco político e geopolítico com foco em dependência tecnológica.
+Consultoria da **derossi.dev** (J. de Rossi Molina Ltda.) de análise de risco político e geopolítico com foco em dependência tecnológica. Público: diretorias de empresas industriais e exportadoras e as áreas de comércio internacional, compras e jurídico.
 
 ## Sistema Visual (Minimalismo Suíço · Paleta MP206)
 
@@ -11,7 +11,18 @@ Produto da **derossi.dev** dedicado a forecasting e análise de risco político 
 - **Tipografia:** `Inter` (pesos `400` e `500`), sem fontes extras.
 - **Regras de preservação:** `site/index.html` é a direção visual oficial gerada no Juice. Preserve o layout, espaçamentos, escala tipográfica e paleta; ao atualizar textos ou criar páginas internas (como `/privacidade/`, `/termos/` ou artigos de pesquisa), estenda apenas a partir das variáveis e componentes já existentes em `site/index.html`.
 
+## Regras de texto
+
+- **Voz:** "a Hemisphere" (terceira pessoa, feminino). Não usar "equipe" nem "nossa equipe".
+- **Independência:** usar "No serviço, sem vínculo partidário". Não usar "apartidária" nem "non-partisan".
+- **Método:** citar as quatro perguntas (quem decide, qual sinal vem antes, onde bloqueia a operação, quando agir), mas não o nome do método até o pedido no INPI ser protocolado. Não prometer previsão quantitativa: fato com fonte e data, probabilidades em faixas.
+- **Preços:** nenhum valor no site; usar "Sem custo" ou "Sob consulta".
+- **Webapp:** manter, mas sem "em desenvolvimento" nem "acesso antecipado" enquanto a decisão sobre ele estiver pendente.
+- **Não publicar:** trechos marcados [CONFIRMAR] ou "NÃO PUBLICAR" nas notas de origem, a página "Independência e conduta" e o link para ela (só depois da revisão do advogado e de existir o outro sócio), e a afirmação de "vinte anos" de atuação.
+- **Bilíngue:** todo texto visível leva `data-pt` e `data-en` no mesmo elemento (ver `site/assets/main.js`). Ao mudar o PT, atualizar o EN junto. Como o script troca o `textContent`, não colocar links dentro de elementos traduzidos.
+
 ## Contato
 
-- `contato@derossi.dev`
+- `hemisphere@derossi.dev` (Hemisphere) e `contato@derossi.dev` (institucional)
+- LinkedIn `hemisphere-risk`, Instagram `hemisphere.risk`
 - Empresa controladora: `https://derossi.dev`

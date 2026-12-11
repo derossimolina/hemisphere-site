@@ -1,13 +1,14 @@
 # hemisphere-site
 
-Site institucional do produto **Hemisphere** (`https://hemisphere.derossi.dev`), desenvolvido pela [derossi.dev](https://derossi.dev): forecasting, monitoramento via IA e análise de risco político e geopolítico com foco em dependência tecnológica.
+Site da **Hemisphere** (`https://hemisphere.derossi.dev`), consultoria da [derossi.dev](https://derossi.dev) de análise de risco político e geopolítico com foco em dependência tecnológica. As regras de texto e de visual estão em `AGENTS.md`.
 
 ## Estrutura
 
 - `site/index.html` — Página inicial (`/`)
-- `site/sobre/index.html` — Sobre o Hemisphere, webapp em desenvolvimento e trajetória da `derossi.dev` (`/sobre/`)
-- `site/features/index.html` — Soluções & Entregáveis (`/features/`)
-- `site/contato/index.html` — Formulário de contato via FormSubmit (`/contato/`)
+- `site/features/index.html` — Soluções: as nove soluções da esteira, com valores "sem custo" ou "sob consulta" (`/features/`)
+- `site/metodo/index.html` — Método: as quatro perguntas e as regras de rigor (`/metodo/`)
+- `site/sobre/index.html` — Sobre a Hemisphere, a `derossi.dev`, quem conduz e o webapp (`/sobre/`)
+- `site/contato/index.html` — Contato com formulário via FormSubmit, sigilo e prazo de resposta (`/contato/`)
 - `site/assets/` — CSS, JS bilíngue (`PT` / `EN`), favicon oficial e imagens locais
 
 ## Prévia local
@@ -20,7 +21,7 @@ Abra http://localhost:8767.
 
 ## Publicação (GitHub Pages)
 
-O deploy automático está configurado em `.github/workflows/deploy-pages.yml` (publica a pasta `site/` a cada push na branch `main`).
+O deploy automático está configurado em `.github/workflows/deploy-pages.yml` (publica a pasta `site/` a cada push na branch `main`). Commits locais não publicam nada; o push publica.
 
 Para o domínio customizado `hemisphere.derossi.dev` (definido em `site/CNAME`), configure no DNS de `derossi.dev`:
 
