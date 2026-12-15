@@ -210,4 +210,15 @@
         });
     });
   }
+  // 5. Segment accordion: one segment open at a time (fallback where <details name> is unsupported)
+  var segItems = document.querySelectorAll('.seg-item');
+  segItems.forEach(function (item) {
+    item.addEventListener('toggle', function () {
+      if (!item.open) { return; }
+      segItems.forEach(function (other) {
+        if (other !== item && other.open) { other.open = false; }
+      });
+    });
+  });
+
 })();
