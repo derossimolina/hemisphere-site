@@ -5,7 +5,7 @@ Site da **Hemisphere** (`https://hemisphere.derossi.dev`), consultoria da [deros
 ## Estrutura
 
 - `site/index.html` — Página inicial (`/`)
-- `site/features/index.html` — Soluções: as nove soluções da esteira, com valores "sem custo" ou "sob consulta" (`/features/`)
+- `site/features/index.html` — Soluções: os 11 serviços do portfólio, com valores "sem custo" ou "sob consulta" (`/features/`)
 - `site/metodo/index.html` — Método: as quatro perguntas e as regras de rigor (`/metodo/`)
 - `site/sobre/index.html` — Sobre a Hemisphere, a `derossi.dev`, quem conduz e o webapp (`/sobre/`)
 - `site/contato/index.html` — Contato com formulário via FormSubmit, sigilo e prazo de resposta (`/contato/`)

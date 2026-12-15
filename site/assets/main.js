@@ -50,6 +50,13 @@
       }
     });
 
+    document.querySelectorAll('[data-alt-pt][data-alt-en]').forEach(function (el) {
+      var val = el.getAttribute(safeLang === 'en' ? 'data-alt-en' : 'data-alt-pt');
+      if (val !== null) {
+        el.setAttribute('alt', val);
+      }
+    });
+
     document.querySelectorAll('[data-placeholder-pt][data-placeholder-en]').forEach(function (el) {
       var val = el.getAttribute(safeLang === 'en' ? 'data-placeholder-en' : 'data-placeholder-pt');
       if (val !== null) {
