@@ -1,6 +1,6 @@
 # Hemisphere — Site Institucional (`hemisphere.derossi.dev`)
 
-Consultoria da **derossi.dev** (J. de Rossi Molina Ltda.) de análise de risco político e geopolítico com foco em dependência tecnológica. Público: diretorias de empresas industriais e exportadoras e as áreas de comércio internacional, compras e jurídico.
+Consultoria da **derossi.dev** (J. de Rossi Molina Ltda.) de comércio internacional, risco geopolítico e dependência tecnológica. Público: diretorias de empresas industriais e exportadoras e as áreas de comércio internacional, compras e jurídico.
 
 ## Sistema Visual (Minimalismo Suíço · Paleta MP206)
 
@@ -13,6 +13,7 @@ Consultoria da **derossi.dev** (J. de Rossi Molina Ltda.) de análise de risco p
 
 ## Regras de texto
 
+- **Escopo (23/12/2026):** não oferecer relações governamentais nem o antigo segmento "Poder e Relações Institucionais". Sistemas e operação de comércio exterior (NCM, trading, despacho) ficam na derossi.dev.
 - **Voz:** "a Hemisphere" (terceira pessoa, feminino). Não usar "equipe" nem "nossa equipe".
 - **Independência:** usar "No serviço, sem vínculo partidário". Não usar "apartidária" nem "non-partisan".
 - **Método:** citar as quatro perguntas (quem decide, qual sinal vem antes, onde bloqueia a operação, quando agir), mas não o nome do método até o pedido no INPI ser protocolado. Não prometer previsão quantitativa: fato com fonte e data, probabilidades em faixas.
